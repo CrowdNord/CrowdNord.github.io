@@ -216,8 +216,6 @@ svg { fill: none; }
 
 .message-buttons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
 .message-buttons li { display: flex; }
-/* Odd leftover button (three channels) fills the last row instead of sitting alone. */
-.message-buttons:not(.contact-list) > .msg-btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .msg-btn {
   flex: 1; display: flex; align-items: center; gap: .75rem; min-height: 64px;
   padding: .7rem .85rem; border-radius: var(--radius);
@@ -233,6 +231,7 @@ svg { fill: none; }
 }
 .msg-icon svg { width: 21px; height: 21px; }
 .msg-wa .msg-icon { background: #25D366; }
+.msg-tg .msg-icon { background: #229ED9; }
 .msg-ig .msg-icon { background: radial-gradient(circle at 30% 110%, #FFD776 0%, #F77737 25%, #E1306C 55%, #A334FA 90%); }
 .msg-mail .msg-icon { background: var(--teal); }
 .msg-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
