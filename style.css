@@ -234,6 +234,7 @@ svg { fill: none; }
 .msg-wa .msg-icon { background: #25D366; }
 .msg-tg .msg-icon { background: #229ED9; }
 .msg-ig .msg-icon { background: radial-gradient(circle at 30% 110%, #FFD776 0%, #F77737 25%, #E1306C 55%, #A334FA 90%); }
+.msg-x .msg-icon { background: #000000; }
 .msg-mail .msg-icon { background: var(--teal); }
 .msg-lt .msg-icon { background: #43E660; color: #0B1B2B; }
 .msg-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
