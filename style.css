@@ -231,7 +231,6 @@ svg { fill: none; }
 }
 .msg-icon svg { width: 21px; height: 21px; }
 .msg-wa .msg-icon { background: #25D366; }
-.msg-tg .msg-icon { background: #229ED9; }
 .msg-ig .msg-icon { background: radial-gradient(circle at 30% 110%, #FFD776 0%, #F77737 25%, #E1306C 55%, #A334FA 90%); }
 .msg-mail .msg-icon { background: var(--teal); }
 .msg-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
