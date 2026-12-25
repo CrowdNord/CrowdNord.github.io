@@ -42,7 +42,6 @@ body {
 }
 
 img { max-width: 100%; height: auto; display: block; }
-.brand img, .panel-head img, .footer-brand img { filter: grayscale(1); }
 
 a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--black); text-decoration-thickness: 2px; }
