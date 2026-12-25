@@ -24,7 +24,6 @@
     ["login", "log", "signin", "sign", "access"],
     ["2fa", "two-factor", "authenticator", "authentication", "codes", "code"],
     ["cost", "price", "fee", "fees", "pay", "payment", "charge", "money"],
-    ["scam", "scams", "scammer", "fake", "phishing", "fraud", "impersonation"],
     ["crypto", "bitcoin", "wallet"],
     ["phone", "number", "sim"],
     ["appeal", "appeals", "review", "objection"]
@@ -70,7 +69,7 @@
     var s = d.querySelector("summary");
     add(d, "answer", s.textContent, d.textContent.replace(s.textContent, ""), "faq");
   });
-  document.querySelectorAll(".link-list > li, .warn-list > li, .promise-grid > li, .steps > li, .card-do, .card-dont, #privacy").forEach(function (li) {
+  document.querySelectorAll(".link-list > li, .promise-grid > li, .steps > li, .card-do, .card-dont, #privacy").forEach(function (li) {
     var h = li.querySelector("h3");
     if (!h) return;
     var hc = h.cloneNode(true);
